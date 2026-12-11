@@ -1,0 +1,227 @@
+{
+  "runId": "20261211T220839Z-rbm-pillar-press-b3fae3",
+  "stage": "rbm",
+  "repo": "Transformation-Agency/pillar-press",
+  "skillVersion": "1.1.0",
+  "title": "Pillar Press lookout",
+  "subtitle": "The desktop editorial desk is already in the tree, and the papers around it still describe an older room.",
+  "aimQuote": "Pillar Press is the local editorial press that keeps a creator's voice, research, and drafts on their own machine and walks each piece from a desk conversation through review, revision, and publication-shaped outputs the author can stop, edit, or export.",
+  "recommendation": "Paul attests or rewrites the one-sentence aim, keeping the local desk as the product to finish, before any Da Vinci run.",
+  "strongestObjection": "The same tree already contains a hosted subscription product, and several current docs still describe an older desktop that seeded eleven campaigns, listed LinkedIn, and had no updater.",
+  "generatedAt": "2026-12-11T22:16:10Z",
+  "cards": [
+    {
+      "id": "rbm-card-1",
+      "section": "overview",
+      "color": "green",
+      "badge": "AIM",
+      "title": "A desk that stays on the machine",
+      "summary": "The README and the desktop architecture describe a local-first app that turns ideas, research, and drafts into work ready to publish. The proposed sentence above is for Paul to accept or replace. It is not attested.",
+      "bullets": [
+        "README calls it a local-first desktop app for publication-ready content.",
+        "Desktop docs name Tauri, a local Next server, and SQLite as the normal path."
+      ],
+      "evidence": [
+        "README.md",
+        "docs/README.md",
+        "docs/DESKTOP_LOCAL_FIRST.md"
+      ]
+    },
+    {
+      "id": "rbm-card-2",
+      "section": "findings",
+      "color": "green",
+      "badge": "WORKS",
+      "title": "The editorial rooms are in the source",
+      "summary": "A piece can be reviewed, revised, and shaped for specific networks. Gather, Weave, Book, Letter, and Studio sit beside the library. This is source on the pinned commit, not a live click-through.",
+      "bullets": [
+        "Seven gates: strategy, audience, tone, rigor, stress, clarity, self.",
+        "Platform order in code ends with Threads, not LinkedIn.",
+        "New campaigns start from a blank references skeleton."
+      ],
+      "evidence": [
+        "lib/gates.ts",
+        "public/generators.js",
+        "lib/seed-data.ts",
+        "public/app.jsx",
+        "db/local-sqlite-schema.sql"
+      ]
+    },
+    {
+      "id": "rbm-card-3",
+      "section": "findings",
+      "color": "green",
+      "badge": "SHIPPED",
+      "title": "The published release is v0.2.2",
+      "summary": "package.json and the Tauri manifest say 0.2.2. GitHub's newest release is v0.2.2 and includes desktop installers plus latest.json. The README still badges v0.2.1.",
+      "bullets": [
+        "Cargo.toml version is 0.2.2.",
+        "The v0.2.2 release asset list includes latest.json.",
+        "Changelog sections stop at Unreleased and 0.1.0."
+      ],
+      "evidence": [
+        "package.json",
+        "src-tauri/Cargo.toml",
+        "CHANGELOG.md",
+        "README.md"
+      ]
+    },
+    {
+      "id": "rbm-card-4",
+      "section": "findings",
+      "color": "red",
+      "badge": "SPLIT",
+      "title": "The guides and the tree disagree",
+      "summary": "Several load-bearing sentences describe a build this commit does not contain. A later stage that obeys those sentences would rebuild the wrong room.",
+      "bullets": [
+        "DATA_MODEL says seed eleven campaigns. CAMPAIGN_NAMES is an empty list.",
+        "README lists LinkedIn outputs. generators.js ships Threads.",
+        "PRODUCTION_READINESS says there is no updater feed. main.rs registers the updater plugin.",
+        "BUILD_BRIEF points at prototype-reference/, and that directory is not in the tree."
+      ],
+      "evidence": [
+        "docs/DATA_MODEL.md",
+        "lib/seed-data.ts",
+        "README.md",
+        "public/generators.js",
+        "docs/PRODUCTION_READINESS.md",
+        "src-tauri/src/main.rs",
+        "docs/BUILD_BRIEF.md"
+      ]
+    },
+    {
+      "id": "rbm-card-5",
+      "section": "risks",
+      "color": "red",
+      "badge": "TRAP",
+      "title": "Two products share this repository",
+      "summary": "Hosted mode adds Supabase sign-in, Stripe plans, quotas, and a job table. The SaaS contract says that work must not weaken the desktop. Treating the subscription as the aim would miss the desk the release actually ships.",
+      "bullets": [
+        "lib/local/mode.ts switches hosted versus local-first.",
+        "SaaS stages 2 through 6 are marked started, not finished.",
+        "Team collaboration is explicitly later."
+      ],
+      "evidence": [
+        "docs/saas-product-contract.md",
+        "lib/local/mode.ts",
+        "lib/billing/entitlements.ts",
+        "middleware.ts"
+      ]
+    },
+    {
+      "id": "rbm-card-6",
+      "section": "choices",
+      "color": "amber",
+      "badge": "ATTEST",
+      "title": "Paul chooses the sentence",
+      "summary": "Humans attest. This run does not. The aimQuote is a proposal that ranks the local desk first and leaves the hosted app as a side door.",
+      "bullets": [
+        "Accept the sentence as written.",
+        "Rewrite it on the draft before Da Vinci.",
+        "Hold the next stage."
+      ],
+      "evidence": [
+        "docs/renaissance/01-rbm-vision-and-audit.md"
+      ],
+      "forkMode": "single",
+      "forkChoices": [
+        {
+          "id": "opt-desktop",
+          "label": "Attest the local editorial press as the aim. Hosted SaaS stays adjacent."
+        },
+        {
+          "id": "opt-dual",
+          "label": "Attest both tracks as one product, with the desktop as the default runtime."
+        },
+        {
+          "id": "opt-rewrite",
+          "label": "Replace the sentence in writing before any later stage runs."
+        }
+      ]
+    },
+    {
+      "id": "rbm-card-7",
+      "section": "choices",
+      "color": "amber",
+      "badge": "HOLD",
+      "title": "Da Vinci waits on the sentence",
+      "summary": "The next Renaissance stage needs an attested aim. An agent checkbox is not that attestation. The open boxes are in the aim page of this ledger.",
+      "bullets": [
+        "Do not start Da Vinci from this proposal alone.",
+        "Do not merge this research PR as product approval."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261211T220839Z-rbm-pillar-press-b3fae3/12-aim.md"
+      ]
+    },
+    {
+      "id": "rbm-card-8",
+      "section": "plan",
+      "color": "blue",
+      "badge": "DONE",
+      "title": "Finish this press, do not replace it",
+      "summary": "Completion means the same desktop system: empty start, the author's references, the seven gates, the platforms the code names, local export and backup, optional cloud models. The hosted door can stay, and a desktop launch does not require it.",
+      "bullets": [
+        "The static shell index.html loads is not checked in. A build step is supposed to create public/build.",
+        "That build was not run here."
+      ],
+      "evidence": [
+        "docs/BUILD_BRIEF.md",
+        "public/index.html",
+        "docs/DESKTOP_LOCAL_FIRST.md"
+      ]
+    },
+    {
+      "id": "rbm-card-9",
+      "section": "plan",
+      "color": "blue",
+      "badge": "NEXT",
+      "title": "Attest, then build",
+      "summary": "The smallest next move is a human edit or signature on the vision sentence. After that, a later stage can chase paper drift and the missing compiled shell. This stage stops.",
+      "bullets": [
+        "Read the child story first.",
+        "Check one aim box or write a replacement sentence."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261211T220839Z-rbm-pillar-press-b3fae3/08b-story.md",
+        ".renaissance/rbm/20261211T220839Z-rbm-pillar-press-b3fae3/12-aim.md"
+      ]
+    },
+    {
+      "id": "rbm-card-10",
+      "section": "handoff",
+      "color": "violet",
+      "badge": "GATES",
+      "title": "Sanctum finished, proof did not",
+      "summary": "Gates G0 through G7 passed as a single-reader sanctum on the pinned commit. Tests, Cargo tests, and the UI were not run. Full council and the extra finished-picture letters were not run because this was not full mode.",
+      "bullets": [
+        "Pinned commit 3514c640, same as main at bind time.",
+        "Inventory fingerprint is on 02-inventory.md and is not a Git sha.",
+        "G8 is the draft research PR only."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261211T220839Z-rbm-pillar-press-b3fae3/09-run-report.md",
+        ".renaissance/rbm/20261211T220839Z-rbm-pillar-press-b3fae3/02-inventory.md"
+      ]
+    },
+    {
+      "id": "rbm-card-11",
+      "section": "risks",
+      "color": "violet",
+      "badge": "CATCH",
+      "title": "Do not rebuild the missing prototype",
+      "summary": "The briefs still call prototype-reference the source of truth. It is not here. The living prompts are the ports under lib/ and public/. June 24 audit notes that say the updater is absent are older than main.rs.",
+      "bullets": [
+        "Do not seed eleven named campaigns to satisfy DATA_MODEL.",
+        "Do not add LinkedIn to match the README unless the aim changes.",
+        "A sealed ledger hash is not Paul's signature."
+      ],
+      "evidence": [
+        "lib/gates.ts",
+        "docs/BUILD_BRIEF.md",
+        "docs/security-audit/2026-06-24-desktop-security-audit.md",
+        "src-tauri/src/main.rs"
+      ]
+    }
+  ]
+}

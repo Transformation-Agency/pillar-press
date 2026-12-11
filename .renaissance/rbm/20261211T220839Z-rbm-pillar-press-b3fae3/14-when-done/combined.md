@@ -1,0 +1,11 @@
+# Letter — combined lenses — pillar-press
+
+This letter is one sanctum pass. It is not four independent reviews. The separate Architect, Operator, Historian, and Child-advocate letters were NOT_RUN because this run is sanctum.
+
+What already stands is a desktop editorial press with a real pipeline. Campaigns start empty (`lib/seed-data.ts`). Pieces can be reviewed by seven named gates (`lib/gates.ts`), revised, and emitted as Substack, Facebook, Instagram, X, and Threads (`public/generators.js`). Gather, Weave, Book, Letter, and Studio have screens and API routes. SQLite is the local store (`db/local-sqlite-schema.sql`). Tauri starts that stack, including a Gather scheduler and an updater plugin (`src-tauri/src/main.rs`). A hosted path with auth, Stripe, quotas, and jobs stands beside it and the contract forbids that path from weakening the desktop (`docs/saas-product-contract.md`).
+
+The proposed finished picture is that same press, closed around the person at the machine. They install it, skip any hosted account, fill their own references, and can trust the review and the exports to use those references. The HTML shell they see is produced by the documented static build and then packaged, so a fresh tree is not missing the desk, it is missing the generated bundle until that build runs. Backups stay local and redact keys, as the desktop doc already specifies. The website remains available for operators who deploy hosted mode, with plans and quotas that do not become a requirement on the desktop. Release notes, the README badges, and the data-model page catch up to v0.2.2, to Threads, to the empty start, and to the updater that the release assets already show. That picture is a proposal. It is not evidence that the app already behaves this way in a live session.
+
+The remaining gap is proof and paper, plus the hosted work the contract still calls started rather than done. Tests and a clean-machine launch were not run. The prototype directory the briefs still cite is gone, so finishing means staying with the ports that are here. Team collaboration is named as later hosted work, not as a hole in the local desk.
+
+A child can say it back: the writing desk stays on my computer, it starts empty, it helps me check and shape a piece, and the paid website is a different door.
