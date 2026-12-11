@@ -143,7 +143,7 @@ A child can say it back: the writing desk stays on my computer, it starts empty,
 | G5 Story | PASS |
 | G6 Finished picture | PASS, one combined letter; three extra letters NOT_RUN |
 | G7 Report | PASS |
-| G8 Publication | Draft research PR only. See `gates/G8.md` after seal. Not a merge. |
+| G8 Publication | PASS. Draft PR https://github.com/Transformation-Agency/pillar-press/pull/3. Not a merge. |
 
 ## What this run did not do
 

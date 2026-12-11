@@ -1,0 +1,146 @@
+{
+  "attestation": "None; structural hashes only, not semantic verification or a human signature",
+  "files": [
+    {
+      "bytes": 2547,
+      "path": "00-intake.md",
+      "sha256": "77b12f394858038b84f00379a7d08eec0ce142c15ff7cb51417ced4587883beb"
+    },
+    {
+      "bytes": 2019,
+      "path": "00b-preflight.md",
+      "sha256": "d0816748229e39ba1c7a81a87d785f338020f4f5b821c4b0451e8699ec0de6a6"
+    },
+    {
+      "bytes": 1772,
+      "path": "01-source.md",
+      "sha256": "c57ec234401e46346ef71491c9ac22af62257d2cea84f53826e50f64214a6a2a"
+    },
+    {
+      "bytes": 123988,
+      "path": "02-inventory.json",
+      "sha256": "5171d63319661e31c4805a0f99d951aef5501d22868d9ae86148f852823173e0"
+    },
+    {
+      "bytes": 1360,
+      "path": "02-inventory.md",
+      "sha256": "a85ba420cd7edb551a3d9deb56594131b9ce1dc6999b1ba01c87a39d9b3bed06"
+    },
+    {
+      "bytes": 4085,
+      "path": "03-context-pack.md",
+      "sha256": "0ab1a360c7a0824bd8bf3a7c9f6cc4a065d01d5235752c4594c60350754d0599"
+    },
+    {
+      "bytes": 5879,
+      "path": "03-ecosystem.md",
+      "sha256": "3ba2004e12e6b3aea24de4813313e75a5f1072815441b85d8a336786c7dcff6f"
+    },
+    {
+      "bytes": 6601,
+      "path": "04-seat.md",
+      "sha256": "8ce370692bad1980bad182bec704294c14b5cf1dc691bd55703e8388f37b7fa6"
+    },
+    {
+      "bytes": 4534,
+      "path": "08-canon.md",
+      "sha256": "86f570def4a1d8ae9d4678bd06e699fe1c0abdbe5a48307e3c42dd65dd975ae6"
+    },
+    {
+      "bytes": 2135,
+      "path": "08b-story.md",
+      "sha256": "46bce9b9c2e5832cbbe20cfd61ec1d9eb0c5ec09f6735ddd20e13b0aa3f6e903"
+    },
+    {
+      "bytes": 4156,
+      "path": "09-run-report.md",
+      "sha256": "46f8cdf21b3e7d837a774d218afb8a1539c8d222225999110c640b80f2e15cc6"
+    },
+    {
+      "bytes": 1033,
+      "path": "10-publish.md",
+      "sha256": "ac55b6efe9a78199eb9b7be6faef5469c7142f170db351504ab141a0fdd36b28"
+    },
+    {
+      "bytes": 2170,
+      "path": "12-aim.md",
+      "sha256": "128b1f96d916f2e2f6e9e3f3a24dd31b3ed20fa83fb2949af858d558c0570e0c"
+    },
+    {
+      "bytes": 852,
+      "path": "14-when-done.md",
+      "sha256": "3d8f25e1bb9af8fd33e687a47887544601eacc6beef35e2cdf71cef63b7a04a8"
+    },
+    {
+      "bytes": 2308,
+      "path": "14-when-done/combined.md",
+      "sha256": "b39a87c0a38372bb15eb77d8e7ca7a6e39fc6998391090fbe04b4616d3ad9f24"
+    },
+    {
+      "bytes": 2132,
+      "path": "15-handoff.md",
+      "sha256": "163d2fb98e35e692c97e91947f9555c04f0ec31047bfcea7cbc1e0eb1697bf06"
+    },
+    {
+      "bytes": 3118,
+      "path": "evidence-index.md",
+      "sha256": "8663c94306fb1764bd8800e8ac2aae85c6f649cc6a72bbcd519756709a05035c"
+    },
+    {
+      "bytes": 1370,
+      "path": "gates/G0.md",
+      "sha256": "9f1a93ceff5b446928e65284b47714b0c14bad4b72e1c0e055d959f6f4f9c0e1"
+    },
+    {
+      "bytes": 1248,
+      "path": "gates/G1.md",
+      "sha256": "66961c660234cd9a7ee70689647fd2c3baf57ea60f725924dd53983dc2794e2d"
+    },
+    {
+      "bytes": 2511,
+      "path": "gates/G2.md",
+      "sha256": "0c9c940b8f78fab53ffabef314065b7c5ee4b9d773c25f7508b27f06812245b5"
+    },
+    {
+      "bytes": 1594,
+      "path": "gates/G3.md",
+      "sha256": "a0cfb8262f0f8ad10c8708c5e36ac2dd9c5a0c5ab35fd79fe563f88281ae8f8c"
+    },
+    {
+      "bytes": 1433,
+      "path": "gates/G4.md",
+      "sha256": "6ea61dec417d1d121120fc4c1b8bbe2160743bc55665d38dcee4a1657140032f"
+    },
+    {
+      "bytes": 1158,
+      "path": "gates/G5.md",
+      "sha256": "f8cad9d01ba503c950e37193fd8fc0b64b32809dff2c9ccc37759e225bf00213"
+    },
+    {
+      "bytes": 1364,
+      "path": "gates/G6.md",
+      "sha256": "98628300baef8d7dc33ee44987082c907246f9ffa19f51c62547209eaeb17f9b"
+    },
+    {
+      "bytes": 1303,
+      "path": "gates/G7.md",
+      "sha256": "a59634f78cf1a0b9e5a0fe90bc12e2ded44e864f4df81c275f2308158cad0a01"
+    },
+    {
+      "bytes": 1271,
+      "path": "gates/G8.md",
+      "sha256": "8646730dc25715998d5c3f23e76d12410f9459cae49f46bc6b72872a864df8a9"
+    },
+    {
+      "bytes": 191,
+      "path": "run.json",
+      "sha256": "f21619aa665f8f7ec1b7debe0b317aa94e1999cb0cbb48c652b5fcfde8b4d5f1"
+    },
+    {
+      "bytes": 9542,
+      "path": "studio-cards.json",
+      "sha256": "322b576a645b9d77b8337cd8a484c973f51a7a39ce2c8cbd2860770490240510"
+    }
+  ],
+  "schema_version": "1.1.0"
+}
